@@ -88,7 +88,8 @@ html:not(.justcomix):not(.homepage):not(.nocomix) {
         article.post {
 
             blockquote.ai-lorem table {
-                display: none !important;
+                display: table;
+                //display: none !important;
             }
         }
     }
