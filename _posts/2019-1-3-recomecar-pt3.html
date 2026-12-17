@@ -42,17 +42,22 @@ sumario: serviço público
 </style>
 
 <script>
-    window.onscroll = function(ev) {
-        if ((window.innerHeight + window.pageYOffset) >= document.body.offsetHeight) {
+window.addEventListener('load', function () {
+    var fim = document.createElement('div');
+    fim.style.cssText = 'height:1px; width:100%; clear:both;';
+    document.body.appendChild(fim);
 
-            var myrepeat = document.createElement('article');
-            myrepeat.className = 'post';
-            myrepeat.innerHTML = "<div class='coluna'><img class='myrepeat featured' alt='loop' src='https://raw.githubusercontent.com/ospositivos/files/master/recomecar-pt3/butwhat-loop.gif?raw=true'></div>";
-            document.body.appendChild(myrepeat);
+    var observador = new IntersectionObserver(function (entradas) {
+        if (!entradas[0].isIntersecting) return;
 
-        }
-    };
+        var artigo = document.createElement('article');
+        artigo.className = 'post';
+        artigo.innerHTML = "<div class='coluna'><img class='myrepeat featured' alt='loop' src='https://raw.githubusercontent.com/ospositivos/files/master/recomecar-pt3/butwhat-loop.gif'></div>";
+        document.body.insertBefore(artigo, fim);
+    }, { rootMargin: '0px 0px 50px 0px' });
 
+    observador.observe(fim);
+});
 </script>
 <div class="coluna">
 
@@ -89,50 +94,12 @@ sumario: serviço público
 </div>
 <div class="info info-ai coluna">
     <blockquote class="ai-lorem">
-        <p>O texto é uma reflexão irónica e algo desencantada da crítica de banda desenhada independente portuguesa e a forma como certos projectos culturais constroem memória, autoridade e exclusão.</p>
+        <p>O texto reflecte criticamente sobre o Portuguese Small Press Yearbook 2018 enquanto objecto de divulgação, memória e legitimação da banda desenhada independente portuguesa. A partir de uma citação que questiona a autoridade das listas de “melhores do ano”, o autor enquadra o yearbook não como inventário totalizante da produção nacional, mas como selecção parcial, condicionada por redes de contacto, afinidades editoriais, circuitos alternativos de distribuição e escolhas curatoriais. A edição de 2018 é apresentada como um reinício ou reformulação do projecto, marcada pela intervenção de Marcos Farrajota e pela participação de autores como Filipe Felizardo, Mao, Xavier Almeida, Ema Gaspar, Francisco Sousa Lobo, Bruno Borges e Paulo Mendes, entre outros.</p>
 
-        <p><b>Resumo crítico</b></p>
+        <p>A análise problematiza a relação entre crítica, arquivo e circulação cultural, sublinhando as limitações de qualquer tentativa de mapear integralmente a edição independente e a auto-edição em banda desenhada. O texto contrapõe a efemeridade de muitos nomes e projectos à persistência de alguns autores que conseguem manter continuidade para além da novidade inicial, destacando Rudolfo e Francisco Sousa Lobo como figuras de maior interesse ou permanência no panorama observado. Ao mesmo tempo, adopta uma postura autoconsciente e irónica perante o próprio afastamento do autor em relação à banda desenhada portuguesa contemporânea.</p>
 
-        <p>O autor parte de uma citação sobre listas de “melhores do ano” para pôr em causa a autoridade crítica: ninguém lê tudo, ninguém conhece tudo, e por isso qualquer tentativa de apresentar um panorama total de uma área artística é necessariamente parcial. Esta ideia serve de enquadramento para falar do Portuguese Small Press Yearbook 2018, publicação dedicada à edição independente e à auto-edição, com trabalhos de vários autores ligados à banda desenhada e ilustração.</p>
+        <p>A parte final centra-se na disponibilidade dos números esgotados do Portuguese Small Press Yearbook em formato PDF pago, defendendo que, uma vez esgotado o objecto físico, o conteúdo deveria ser disponibilizado gratuitamente em linha. O argumento assenta na ideia de que o valor principal destas publicações não reside necessariamente no seu potencial comercial ou no legado artístico imediato das obras recenseadas, mas na sua função documental, crítica e arquivística. Assim, o texto valoriza o yearbook como peça de uma conversa cultural em curso, cuja relevância depende da acessibilidade e da possibilidade de ser integrada por leitores, investigadores e futuros criadores.</p>
 
-        <p>O texto reconhece o interesse do projecto, mas sublinha imediatamente uma tensão: se o Yearbook pretende funcionar como registo anual da pequena edição portuguesa, então a sua validade depende da amplitude do levantamento. Ora, segundo o autor, a edição de 2018, organizada com a colaboração de Marcos Farrajota, não oferece propriamente uma listagem abrangente da produção de banda desenhada daquele ano. Em vez disso, parece reflectir sobretudo o círculo de contactos, gostos, afinidades e circuitos frequentados pelo editor.</p>
-
-        <p>A crítica central é essa: o Yearbook pode apresentar-se como documento panorâmico, mas funciona mais como uma selecção subjectiva. O autor considera até positivo que o relatório não inclua uma listagem pretensamente completa, porque isso evitaria dar uma falsa impressão de totalidade. A ausência de uma lista integral é vista como uma forma de honestidade involuntária: melhor admitir, ainda que indirectamente, que se trata de uma amostra parcial do que fingir representar toda a produção de banda desenhada independente portuguesa.</p>
-
-        <p>O tom torna-se depois mais pessoal e sarcástico. O autor compara a leitura dos relatórios de Farrajota aos cartazes de festivais que já não frequenta: muitos nomes desconhecidos, algumas figuras familiares, muita novidade efémera e poucos autores que parecem resistir ao tempo. Há aqui uma visão bastante céptica da BD independente portuguesa, vista como um meio marcado por aparições rápidas, projectos passageiros e pouca continuidade. Ainda assim, o autor destaca alguns nomes que lhe interessam ou que considera persistentes, como Rudolfo e Francisco Sousa Lobo.</p>
-
-        <p>Na parte final, o texto desloca-se para uma crítica ao acesso aos arquivos. A editora do Portuguese Small Press Yearbook disponibilizou PDFs de números esgotados por 5 euros, mas o autor questiona essa decisão. Para ele, quando o objecto físico já está esgotado e o valor comercial do conteúdo é reduzido, faria mais sentido libertar os PDFs gratuitamente online. O argumento é cultural e documental: mesmo que muitas dessas obras tenham tido circulação mínima e não venham a constituir um “legado” artístico forte, as recensões e registos têm valor enquanto memória de uma conversa cultural. Se ficarem fechados, pagos ou inacessíveis, deixam de participar nessa conversa.</p>
-
-        <p><b>Ideias principais</b></p>
-
-        As listas anuais e os balanços críticos têm sempre uma autoridade problemática.
-        Ninguém consegue conhecer toda a produção de uma área artística, sobretudo num meio disperso como a edição independente.
-        O Portuguese Small Press Yearbook 2018 é valorizado como objecto de registo, mas criticado pela sua parcialidade.
-        A selecção de autores parece depender de redes pessoais, afinidades e circuitos específicos.
-        A BD independente portuguesa é retratada como um meio instável, com muita produção efémera e pouca continuidade visível.
-        O autor defende maior abertura dos arquivos, especialmente quando os livros físicos já estão esgotados.
-        A memória cultural, mesmo de obras pouco lidas, depende do acesso público à documentação.
-
-        <p><b>Tom e estilo</b></p>
-
-        <p>O texto é fortemente opinativo, irónico e provocador. Mistura português e inglês, usa apartes coloquiais, sarcasmo e referências internas ao meio da banda desenhada portuguesa. Há uma recusa deliberada de neutralidade: o autor não tenta esconder gostos, cansaço, distanciamento ou antipatia por certas dinâmicas do circuito.</p>
-
-        <p>Essa estratégia dá energia ao texto, mas também o torna menos acessível. Quem não conhecer os nomes, publicações e debates referidos pode sentir-se fora da conversa. O texto parece escrito para leitores já familiarizados com o meio da BD alternativa portuguesa, não para um público geral.</p>
-
-        <p><b>Leitura crítica</b></p>
-
-        <p>O ponto mais forte do texto é a denúncia da falsa totalidade. O autor lembra que qualquer “yearbook”, “relatório” ou lista anual é sempre uma construção parcial. Esta observação é pertinente, sobretudo em áreas culturais pequenas, onde as relações pessoais, os circuitos de distribuição e as afinidades estéticas têm grande peso.</p>
-
-        <p>Também é relevante a defesa do acesso livre aos arquivos. O argumento é convincente: se estas publicações documentam uma cena cultural frágil e pouco visível, a sua disponibilidade online poderia ser mais importante do que uma pequena receita obtida com a venda de PDFs. Nesse sentido, o texto pensa a crítica não apenas como opinião, mas como preservação de memória.</p>
-
-        <p>Por outro lado, a própria posição do autor é contraditória. Critica a parcialidade dos outros, mas assume também a sua própria desatenção, desinteresse e afastamento em relação a boa parte da produção de BD portuguesa. Essa honestidade é interessante, mas fragiliza a autoridade da crítica: o autor acusa o Yearbook de ser limitado, ao mesmo tempo que admite não acompanhar de perto muitos dos autores e obras em causa.</p>
-
-        <p>Há ainda um certo desprezo pelo meio que pode soar excessivo. Quando afirma que muita BD independente portuguesa foi lida por “só 5 pessoas” e que não terá legado, o texto ganha força satírica, mas perde alguma nuance. Mesmo obras de circulação mínima podem ter impacto indirecto, formar redes, influenciar práticas editoriais ou criar memória afectiva dentro de comunidades pequenas.</p>
-
-        <p><b>Síntese final</b></p>
-
-        <p>O texto é uma crítica mordaz ao modo como a banda desenhada independente portuguesa é registada, legitimada e arquivada. Reconhece valor ao Portuguese Small Press Yearbook, mas recusa vê-lo como retrato completo de uma cena artística. Para o autor, o projecto é mais um documento parcial de uma rede específica do que um verdadeiro panorama anual.</p>
-
-        <p>A sua defesa mais clara é a da abertura: se estas publicações têm importância, então devem circular; se são memória cultural, não devem ficar fechadas em PDFs pagos e pouco acessíveis. O texto acaba, portanto, menos como uma crítica ao Yearbook em si e mais como uma chamada de atenção para o problema maior da BD independente portuguesa: a dificuldade em criar continuidade, arquivo e discussão pública duradoura.</p>
+        <p class="smallish">Palavras-chave: Portuguese Small Press Yearbook; banda desenhada portuguesa; edição independente; auto-edição; pequena imprensa; crítica de banda desenhada; arquivo cultural; Marcos Farrajota; Catarina Figueiredo Cardoso; Rudolfo; Francisco Sousa Lobo; memória editorial; circulação alternativa; curadoria; listas de melhores do ano; cultura independente; PDF; acesso aberto; divulgação cultural; BD portuguesa.</p>
     </blockquote>
 </div>
