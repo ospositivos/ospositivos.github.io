@@ -214,6 +214,16 @@ html:not(.justcomix):not(.homepage):not(.nocomix) {
             }
         }
 
+        // #uncomix tem display:flex inline, só !important o vence
+        #uncomix {
+            display: none !important;
+        }
+
+        // vídeos embebidos: escondidos no resumo da IA (exceto .featured)
+        article.post .video-container:not(.featured) {
+            display: none;
+        }
+
         #next {
             display: block;
         }
