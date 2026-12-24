@@ -233,6 +233,13 @@ html:not(.justcomix):not(.homepage):not(.nocomix) {
                 @include dim-image(1);
                 color: #e0e0e0;
             }
+
+            // imagens: repõe o escurecimento que o "filter: blur(0)" do .info-ai
+            // e o "filter: none" dos .featured anulavam
+            article.post .info-ai img,
+            article.post > .coluna:not(.info-ai):has(> .featured) > img.featured {
+                @include dim-image;
+            }
         }
     }
 }
